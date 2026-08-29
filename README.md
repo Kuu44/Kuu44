@@ -1,17 +1,31 @@
-### Hi there 👋
+# Kushal Shrestha
 
-## I'm Kuu!
+**Full-stack/product engineer building AI SaaS, ecommerce, and workflow products.**
 
-- 🔭 I’m currently working on _designing and building_ Games using Unity 🎮
-- 🌱 I just graduated with a Bachelors in Computer Technology, at [Pulchowk Campus](https://pcampus.edu.np/)
-- 📫 How to reach me: <a href="https://www.linkedin.com/in/kuu44/"><img align="middle" src="https://logodix.com/logo/79650.png" width=25px /></a>
-<a href="mailto:kushal-shrestha@hotmail.com"><img align="middle" src="https://purepng.com/public/uploads/large/purepng.com-mail-iconsymbolsiconsapple-iosiosios-8-iconsios-8-721522596075clftr.png" width=25px /></a>
-<a href="https://discordapp.com/users/421499713880326155/"><img align="middle" src="https://discord.com/assets/9f6f9cd156ce35e2d94c0e62e3eff462.png" width=25px /></a>
-<a href="https://www.snapchat.com/add/shresthak44"><img align="middle" src="https://cdn.discordapp.com/attachments/850952441607749712/858951551813025842/PngItem_300587.png" width=25px /></a> << Click!
-<!--<a href="https://kuu44.github.io">
-  <img align="middle" src="https://github-readme-stats.vercel.app/api?username=Kuu44&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&bg_color=-30,000000,14213d,14213d" />
-</a>-->
-[![Kuu's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kuu44&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&bg_color=-30,000000,14213d,14213d)](https://kuu44.github.io)
-<a href="https://kuu44.github.io">
-  <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kuu44&count_private=true&include_all_commits=true&layout=compact&theme=tokyonight&bg_color=-30,14213d,000000,000000" />
-</a>
+I work across product discovery, UX, React/Next.js interfaces, Node.js services, PostgreSQL data models, integrations, testing, deployment, and production iteration. Verify this experience summary before publishing.
+
+`TypeScript` · `React` · `Next.js` · `Node.js` · `PostgreSQL` · `Prisma` · `Playwright`
+
+[Portfolio](https://niyalo.com) · [LinkedIn](https://www.linkedin.com/in/kuu44) · [Email](mailto:kushal@niyalo.com)
+
+## Selected work
+
+- **[Plane Pin](https://github.com/Kuu44/plane-pin)** - Cross-platform Electron companion for self-hosted Plane, with task filtering, tray/taskbar UX, secure token storage, tests, and packaged releases.
+- **[AudioBookConvert](https://github.com/Kuu44/AudioBookConvert)** - Local-first React and TypeScript app that converts PDF and EPUB files into MP3 audiobooks in the browser.
+- **[Kuu Orchestration](https://github.com/Kuu44/kuu-orchestration)** - Codex plugin for native-subagent delivery with explicit implementation, review, and acceptance gates.
+- **[Claudex Team Bootstrap](https://github.com/Kuu44/claudex-team-bootstrap)** - Windows automation for setting up and validating multi-provider AI coding teams with RAM and security checks.
+
+## Collaboration
+
+- **[10 Orbits](https://github.com/FluxO4/10-Orbits-Game)** - Collaborative Unity and C# game project shipped through the FluxO4 team.
+- **[C Programming Guide](https://github.com/ITClubPulchowk/C-Programming-Guide)** - Community-maintained guide for Pulchowk Campus and IOE students.
+
+## How I build
+
+- Product-first: turn user problems into shipped releases.
+- Full stack: interfaces, APIs, authentication and RBAC, data models, background jobs, and integrations.
+- Quality: accessibility, testing, performance, migration safety, and production monitoring.
+
+## Current focus
+
+Building AI marketing and client-facing workflow products. Open to remote part-time or freelance full-stack and product-engineering work.
