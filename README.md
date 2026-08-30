@@ -10,11 +10,11 @@ I build products at Youanai across marketing and engineering, and ship client pr
 
 ## Selected work
 
+- **[UR Field Lab](https://www.urfieldlab.com/)** - Public digital platform for a **[World Bank Group](https://www.worldbank.org/)**-supported field lab, delivered through Niyalo.
+- **[SeaSky Cargo](https://seaskycargoservice.com/)** - Grew the logistics site to 100K monthly organic impressions through technical SEO, delivered through Niyalo.
 - **[Youanai Website Buddy](https://youanai.com/website-buddy)** - AI website concierge that learns site content and documents, answers visitors with source links, and captures qualified leads.
 - **[Youanai Social](https://youanai.com/water)** - AI social workspace for Business DNA, on-brand content, campaign scheduling, visual editing, and review-first publishing.
-- **[UR Field Lab](https://www.urfieldlab.com/)** - Public digital platform for a World Bank Group-supported field lab, delivered through Niyalo.
-- **[SeaSky Cargo](https://seaskycargoservice.com/)** - Logistics website and technical SEO delivery through Niyalo.
-- **[ReFashion Thriftstore](https://www.refashion.com.np/)** - Ecommerce storefront and inventory workflow delivered through Niyalo.
+- **[ReFashion Thriftstore](https://www.refashion.com.np/)** - Ecommerce storefront and inventory workflow delivered through Niyalo, supporting 300-500 sales per month.
 
 ## Open source & tools
 
