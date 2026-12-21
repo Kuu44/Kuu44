@@ -1,5 +1,7 @@
 # Kushal Shrestha
 
+[![@Kuu44's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Kuu44&theme=0)](https://git-wrapped.com/2026/Kuu44)
+
 **Full-stack/product engineer building AI SaaS, ecommerce, and workflow products.**
 
 I build products at Youanai across marketing and engineering, and ship client products through Niyalo. I work across product discovery, UX, React/Next.js interfaces, Node.js services, PostgreSQL data models, integrations, testing, deployment, and production iteration.
