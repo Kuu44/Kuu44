@@ -1,5 +1,3 @@
-# Kushal Shrestha
-
 [![@Kuu44's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Kuu44&theme=0)](https://git-wrapped.com/2026/Kuu44)
 
 **Full-stack/product engineer building AI SaaS, ecommerce, and workflow products.**
